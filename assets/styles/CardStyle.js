@@ -21,11 +21,12 @@ const styles = StyleSheet.create({
     fontSize: 16,
     marginTop: 5,
     marginBottom: 5,
-    fontWeight: 'semibold',
+    fontWeight: 'bold',
     color: "#3e3d3dff",
+    textAlign: 'center',
   },
-  price: {
-    fontSize: 14,
+  discription: {
+    fontSize: 16,
     color: "#585858ff",
   },
 });

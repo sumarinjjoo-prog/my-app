@@ -6,8 +6,8 @@ const Card = (props) => {
   return (
     <View style={styles.card}>
         <Text style={styles.id}># {props.id}</Text>
-        <Text style={styles.name}>{props.name}</Text>
-        <Text style={styles.price}>{props.price} บาท</Text>
+        <Text style={styles.name}>Menu: {props.name}</Text>
+        <Text style={styles.discription}>{props.discription}</Text>
     </View>
   );
 };

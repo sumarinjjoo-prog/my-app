@@ -20,7 +20,7 @@ const App = () => {
           key={d.id}
           id={d.id}
           name={d.name}
-          price={d.price}
+          discription={d.discription}
           />
         ))}
       </View>

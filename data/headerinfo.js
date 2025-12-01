@@ -1,6 +1,6 @@
 const Info = {
-    title: "แนะนำ",
-    subtitle: "sdaasdas",
+    title: "แนะนำขนมปัง",
+    subtitle: "ขนมปังต่างประเทศ",
     createBy: "NarongSak",
 }
 

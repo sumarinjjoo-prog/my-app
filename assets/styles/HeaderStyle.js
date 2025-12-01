@@ -2,7 +2,7 @@ import { StyleSheet } from "react-native";
 
 const styles = StyleSheet.create({
   header: {
-    backgroundColor: "#474545ff",
+    backgroundColor: "#924c0fff",
     fontSize: 20,
     padding: 20,
   },
