@@ -1,20 +1,31 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { View, Text, ScrollView } from 'react-native'
+import React from 'react'
+import styles from './assets/styles/AppStyle'
+import Header from './components/Header'
+import Info from './data/headerinfo'
+import data from './data/carddata'
+import Card from './components/Card'
 
-export default function App() {
+const App = () => {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
-  );
+    <ScrollView style={styles.container}>
+      <Header 
+      title={Info.title}
+      subtitle={Info.subtitle}
+      createBy={Info.createBy}
+      />
+      <View style={styles.content}>
+        {data.map((d) => (
+          <Card 
+          key={d.id}
+          id={d.id}
+          name={d.name}
+          price={d.price}
+          />
+        ))}
+      </View>
+    </ScrollView>
+  )
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+export default App
